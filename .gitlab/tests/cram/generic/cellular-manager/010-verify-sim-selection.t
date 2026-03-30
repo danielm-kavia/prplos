@@ -1,0 +1,33 @@
+Create R alias:
+
+  $ alias R="${CRAM_REMOTE_COMMAND:-}"
+
+  $ R logger -t cram "Starting with 010-verify-sim-selection.t test"
+
+Read and verify SIM Reference list:
+
+  $ R "'ba-cli -l -j Cellular.Interface.1.SIMReferenceList\?' | sed '/^$/d'"
+  \[\[Cellular.Interface.1.SIMReferenceList="Device.TrustedElements.SIM.1.,Device.TrustedElements.SIM.2."\]\]
+
+Read and verify AccessPoint:
+
+  $ R "'ba-cli Cellular.AccessPoint.1.Enable\?' | sed '/^$/d'"
+  \[\[ Cellular.AccessPoint.1.Enable=1\]\]
+
+  $ R "'ba-cli Cellular.AccessPoint.2.Enable\?' | sed '/^$/d'"
+  \[\[ Cellular.AccessPoint.2.Enable=0\]\]
+
+Read and verify cellular interface status:
+
+  $ R "'ba-cli Cellular.Interface.1.Status\?' | sed '/^$/d'"
+  \[\[Cellular.Interface.1.Status=Up\]\]
+
+Read and verify SIM under TrustedElements:
+
+  $ R "'ba-cli -l -j TrustedElements.SIM.1.Alias\?' | sed '/^$/d'"
+  \[\[TrustedElements.SIM.1.Alias="SIM1"\]\]
+
+  $ R "'ba-cli -l -j TrustedElements.SIM.2.Alias\?' | sed '/^$/d'"
+  \[\[TrustedElements.SIM.2.Status="SIM2"\]\]
+
+  $ R logger -t cram "Completed with 010-verify-sim-selection.t test"
