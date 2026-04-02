@@ -11,7 +11,7 @@ feeds:
 
   - name: feed_prplos
     uri: https://gitlab.com/prpl-foundation/prplos/feeds/feed-prplos.git
-    revision: main@05c12699a563e5d68f074ec4b99a048a3b2c10c0
+    branch: FEAT-29
 
 additional_packages:
   - feed: packages
@@ -32,6 +32,10 @@ packages:
   - ip6tables-zz-legacy
   - iptables-mod-ipopt
   - iptables-zz-legacy
+  - keyctl
+  - keyutils
+  - kmod-crypto-user
+  - kmod-keys-encrypted
   - libdhcpoptions
   - libfwinterface
   - libfwrules
@@ -78,6 +82,7 @@ packages:
   - prplmesh
   - prplmesh-dm-mapper
   - prplmesh-process-manager
+  - readmfg
   - reboot-service
   - routing-manager
   - ssh-server
@@ -102,6 +107,7 @@ packages:
   - tr181-temperature
   - tr181-usermanagement
   - wifi-sensing
+  - kmod-sysregister
 
 diffconfig: |
           CONFIG_DEVEL=y
