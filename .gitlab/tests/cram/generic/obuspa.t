@@ -4508,6 +4508,7 @@ Check that obuspa has expected datamodel available (minus the platform specific 
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.DiagnosticsMeasurementsRate         proto::prplmesh-dm-mapper
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.DynamicChannelSelectionTaskEnabled  proto::prplmesh-dm-mapper
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.HealthCheckTaskEnabled              proto::prplmesh-dm-mapper
+  Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.HigherLayerRequestIntervalSec       proto::prplmesh-dm-mapper
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.IRERoamingEnabled                   proto::prplmesh-dm-mapper
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.LinkMetricsRequestIntervalSec       proto::prplmesh-dm-mapper
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.LoadBalancingTaskEnabled            proto::prplmesh-dm-mapper
@@ -10003,6 +10004,7 @@ Check that obuspa provides the same datamodel again (minus the platform specific
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.DiagnosticsMeasurementsRate         proto::prplmesh-dm-mapper
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.DynamicChannelSelectionTaskEnabled  proto::prplmesh-dm-mapper
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.HealthCheckTaskEnabled              proto::prplmesh-dm-mapper
+  Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.HigherLayerRequestIntervalSec       proto::prplmesh-dm-mapper
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.IRERoamingEnabled                   proto::prplmesh-dm-mapper
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.LinkMetricsRequestIntervalSec       proto::prplmesh-dm-mapper
   Device.WiFi.DataElements.X_PRPLWARE-COM_Controller.Configuration.LoadBalancingTaskEnabled            proto::prplmesh-dm-mapper
