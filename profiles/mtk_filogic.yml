@@ -8,7 +8,7 @@ description: Build image for MediaTek / Arcadyan Mozart board
 feeds:
   - name: feed_mediatek
     uri: https://gitlab.com/prpl-foundation/prplos/feeds/feed-mediatek
-    revision: df346d6d1ee787f002fb98dfff6c403549a74253
+    revision: 8bddcc5a9c74336c454fc1e3e01f572b7b0f2317
 
 packages:
   - mediatek
